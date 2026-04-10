@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose your vehicle</title>
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+    <header>
+        <div class="left-header">
+            <div class="logo"> <img class="logo" src="images/SG.png" alt="Logo"></div>
+            <div class="menu">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="filter-header">
+                <h3>Filter</h3>
+                <span id="clearFilters" style="cursor:pointer; color:#ff4d05;">CLEAR ALL</span>
+            </div>
+
+            <div class="filter-section">
+                <h4 class="h4">Price Range</h4>
+                <label><input type="checkbox" class="price-filter" data-min="12000" data-max="20000"> 12,000 $ - 20,000 $</label>
+                <label><input type="checkbox" class="price-filter" data-min="21000" data-max="30000"> 21,000 $ - 30,000 $</label>
+                <label><input type="checkbox" class="price-filter" data-min="41000" data-max="50000"> 41,000 $ - 50,000 $</label>
+                <label><input type="checkbox" class="price-filter" data-min="51000" data-max="60000"> 51,000 $ - 60,000 $</label>
+                <label><input type="checkbox" class="price-filter" data-min="71000" data-max="80000"> 71,000 $ - 80,000 $</label>
+                <label><input type="checkbox" class="price-filter" data-min="110000" data-max="150000"> 110,000 $ - 150,000 $</label>
+                <label><input type="checkbox" class="price-filter" data-min="250000" data-max="350000"> 250,000 $ - 350,000 $</label>
+            </div>
+
+            <div class="filter-section">
+                <h4 class="h4">Vehicle Categories</h4>
+                <label><input type="checkbox" class="brand-filter" data-brand="BMW"> BMW</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Mercedes-Benz"> Mercedes-Benz</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Porsche"> Porsche</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Toyota"> Toyota</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Bugatti"> Bugatti</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Ferrari"> Ferrari</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Lamborghini"> Lamborghini</label>
+                <label><input type="checkbox" class="brand-filter" data-brand="Range Rover"> Range Rover</label>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h1>Choose your vehicle</h1>
+            <div class="cars" id="carsGrid">
+                <div class="car" data-price="78000" data-brand="BMW">
+                    <img src="images/a.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">BMW M4 Coupe</h3>
+                        <p>78,000 €</p>
+                        <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="130000" data-brand="Porsche">
+                    <img src="images/b.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Porsche 911 Carrera</h3>
+                        <p>130,000 €</p>
+                         <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="250000" data-brand="Mercedes-Benz">
+                    <img src="images/c.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Mercedes-Benz C63 AMG</h3>
+                        <p>250,000 €</p>
+                         <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="43000" data-brand="Toyota">
+                    <img src="images/d.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Toyota Supra GR</h3>
+                        <p>43,000 €</p>
+                         <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="55000" data-brand="Ford">
+                    <img src="images/e.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Ford Mustang GT</h3>
+                        <p>55,000 €</p>
+                        <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="343000" data-brand="Bugatti">
+                    <img src="images/f.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Bugatti Chiron</h3>
+                        <p>343,000 €</p>
+                         <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="280000" data-brand="Ferrari">
+                    <img src="images/g.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Ferrari F8 Tributo</h3>
+                        <p>280,000 €</p>
+                         <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="261000" data-brand="Lamborghini">
+                    <img src="images/h.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Lamborghini Huracán EVO</h3>
+                        <p>261,000 €</p>
+                         <button> <a href="Buy/index.html">Buy Now</a> </button>
+                    </div>
+                </div>
+
+                <div class="car" data-price="258000" data-brand="Audi">
+                    <img src="images/xx.jpg">
+                    <div class="overlay">
+                        <h3 class="h3">Audi R8 V10</h3>
+                        <p>258,000 €</p>
+                        <button> <a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+<div class="car" data-price="250000" data-brand="BMW">
+                    <img src="images/d (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3">BMW M4</h3>
+                        <p style="margin-top: 350px;">250,000 €</p>
+                        <button style="margin-top: 350px;"> <a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="images/download (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px;" >Mercedes-Benz G-Class</h3>
+                        <p style="margin-top: 350px;">258,000 €</p>
+                        <button style="margin-top: 350px;"> <a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+<div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="images/download.jfif">
+                    <div class="overlay">
+                        <h3 class="h3" >Mercedes-Benz G-Class</h3>
+                        <p style="margin-top: 350px; ">258,000 €</p>
+                        <button style="margin-top: 350px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+<div class="car" data-price="290000" data-brand="Mercedes-Benz">
+                    <img src="img3/download (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">G63 AMG</h3>
+                        <p style="margin-top: 350px; ">290,000 €</p>
+                        <button style="margin-top: 350px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="255000" data-brand="Mercedes-Benz">
+                    <img src="img3/download (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">G63 AMG</h3>
+                        <p style="margin-top: 350px; ">255,000 €</p>
+                        <button style="margin-top: 350px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="268000" data-brand="Mercedes-Benz">
+                    <img src="img3/download.jfif">
+                    <div class="overlay">
+                        <h3 class="h3">G63 AMG</h3>
+                        <p style="margin-top: 350px; ">268,000 €</p>
+                        <button style="margin-top: 350px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="278000" data-brand="Mercedes-Benz">
+                    <img src="img3/f (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" >G-Wagon</h3>
+                        <p style="margin-top: 400px; ">278,000 €</p>
+                        <button style="margin-top: 400px;"> <a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="288000" data-brand="Mercedes-Benz">
+                    <img src="img3/f (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">G-Wagon</h3>
+                        <p style="margin-top: 400px; ">288,000 €</p>
+                        <button style="margin-top: 400px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+<div class="car" data-price="340000" data-brand="Mercedes-Benz">
+                    <img src="img3/Mercedes-Benz G-Wagon.jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">G-Wagon</h3>
+                        <p style="margin-top: 400px; ">340,000 €</p>
+                        <button style="margin-top: 400px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="320000" data-brand="Range Rover ">
+                    <img src="img3/l (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Range Rover Sport</h3>
+                        <p style="margin-top: 420px; ">320,000 €</p>
+                        <button style="margin-top: 420px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="258000" data-brand="BMW">
+                    <img src="img3/l (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">BMW M4</h3>
+                        <p style="margin-top: 400px; ">258,000 €</p>
+                        <button style="margin-top: 400px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+                    <div class="car" data-price="258000" data-brand="Range Rover">
+                    <img src="img3/q (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">Range Rover</h3>
+                        <p style="margin-top: 400px; ">258,000 €</p>
+                        <button style="margin-top: 400px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car" data-price="252000" data-brand="Audi">
+                    <img src="img3/q (3).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 30px; ">Ford Mustang</h3>
+                        <p style="margin-top: 380px; ">252,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+                    <div class="car" data-price="258000" data-brand="Audi">
+                    <img src="img3/q (4).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 30px; ">Dodge Challenger</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+                    <div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/q (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 30px; ">Mercedes-AMG GT</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+<div class="car" data-price="258000" data-brand="Lamborghini">
+                    <img src="img3/Lamborghini Aventador.jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 30px; ">Lamborghini Aventador</h3>
+                        <p style="margin-top: 370px; ">258,000 €</p>
+                        <button style="margin-top: 370px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+<div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/ll (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Mercedes-AMG GT</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="350000" data-brand="Mercedes-Benz">
+                    <img src="img3/ll (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">Mercedes-AMG GT</h3>
+                        <p style="margin-top: 350px; ">350,000 €</p>
+                        <button style="margin-top: 350px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+                   
+
+
+                      <div class="car" data-price="268000" data-brand="Mercedes-Benz">
+                    <img src="img3/ll (4).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Mercedes-AMG GT Coupe</h3>
+                        <p style="margin-top: 380px; ">268,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+<div class="car" data-price="280000" data-brand="Mercedes-Benz">
+                    <img src="img3/ll (5).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Mercedes-AMG GT Coupe</h3>
+                        <p style="margin-top: 380px; ">280,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+                    <div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/lll (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Mercedes-AMG GT Coupe</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+ <div class="car" data-price="280000" data-brand="Mercedes-Benz">
+                    <img src="img3/lll (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Mercedes-AMG GT</h3>
+                        <p style="margin-top: 380px; ">280,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+ <div class="car" data-price="350000" data-brand="Lamborghini">
+                    <img src="img3/lll (3).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">Lamborghini Aventador</h3>
+                        <p style="margin-top: 380px; ">350,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+ <div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/llll (1).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">E-Class Coupe</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+
+                     <div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/car wallpaper 4k.jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">Mercedes-Benz</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+                    
+                     <div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/llll (3).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">AMG GT 4-Door Coupé</h3>
+                        <p style="margin-top: 360px; ">258,000 €</p>
+                        <button style="margin-top: 360px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+                    
+                     <div class="car" data-price="200000" data-brand="Mercedes-Benz">
+                    <img src="img3/llll (4).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 20px; ">GLE Coupe</h3>
+                        <p style="margin-top: 380px; ">200,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+                     <div class="car" data-price="258000" data-brand="Mercedes-Benz">
+                    <img src="img3/llll (2).jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">Mercedes-Benz S-Class</h3>
+                        <p style="margin-top: 380px; ">258,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+ <div class="car" data-price="350000" data-brand="Mercedes-Benz">
+                    <img src="img3/lllll.jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px;">AMG GT 4-Door Coupe</h3>
+                        <p style="margin-top: 380px; ">350,000 €</p>
+                        <button style="margin-top: 380px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+ <div class="car" data-price="250000" data-brand="Range Rover">
+                    <img src="img3/Range Rover Wallpaper for mobile.jfif">
+                    <div class="overlay">
+                        <h3 class="h3" style="margin-top: 40px; ">Range Rover </h3>
+                        <p style="margin-top: 340px; ">250,000 €</p>
+                        <button style="margin-top: 340px;"><a href="Buy/index.html">Buy Now</a> </button>
+                        </div>
+                    </div>
+
+
+</div>
+                    
+                </div>
+            </div>
+        </main>
+    </div>
+<!-- جزء ال js----------------------------------------------------------------------------- -->
+    <script>
+        const cars = document.querySelectorAll('.car');
+        const priceFilters = document.querySelectorAll('.price-filter');
+        const brandFilters = document.querySelectorAll('.brand-filter');
+        const clearBtn = document.getElementById('clearFilters');
+
+        function filterCars() {
+            const activePrices = Array.from(priceFilters).filter(i => i.checked);
+            const activeBrands = Array.from(brandFilters).filter(i => i.checked);
+
+            cars.forEach(car => {
+                const price = parseInt(car.dataset.price);
+                const brand = car.dataset.brand;
+
+                let priceMatch = activePrices.length === 0 || activePrices.some(f => price >= f.dataset.min && price <= f.dataset.max);
+                let brandMatch = activeBrands.length === 0 || activeBrands.some(f => f.dataset.brand === brand);
+
+                if (priceMatch && brandMatch) {
+                    car.style.display = 'block';
+                } else {
+                    car.style.display = 'none';
+                }
+            });
+        }
+
+        priceFilters.forEach(f => f.addEventListener('change', filterCars));
+        brandFilters.forEach(f => f.addEventListener('change', filterCars));
+        
+        clearBtn.addEventListener('click', () => {
+            priceFilters.forEach(f => f.checked = false);
+            brandFilters.forEach(f => f.checked = false);
+            filterCars();
+        });
+    </script>
+</body>
+</html>

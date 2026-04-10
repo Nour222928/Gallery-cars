@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalize Your Order | Premium Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="checkout-wrapper">
+        <header class="main-header">
+            <span class="brand-tag">Premium Motors</span>
+            <h1>Complete Your Reservation</h1>
+            <p>Enter your details below to secure your luxury vehicle.</p>
+        </header>
+       
+        <div class="main-content">
+            <section class="form-container">
+                <form id="checkout-form" action="success.html">
+                    <div class="form-section">
+                        <h3><i class="icon"></i> Personal Information</h3>
+                        <div class="input-grid">
+                            <div class="field">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="Enter your name" required>
+                            </div>
+                            <div class="field">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="example@domain.com" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="icon"></i> Shipping Details</h3>
+                        <div class="field">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+20 000 000 0000" required>
+                        </div>
+                        <div class="field">
+                            <label>Delivery Address</label>
+                            <textarea placeholder="Street name, City, State" rows="2"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="icon"></i> Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="custom-radio">
+                                <input type="radio" name="pay" checked>
+                                <span class="radio-card">Cash on Delivery</span>
+                            </label>
+                            <label class="custom-radio">
+                                <input type="radio" name="pay">
+                                <span class="radio-card">Bank Transfer / Card</span>
+                            </label>
+                        </div>
+                    </div>
+                </form>
+            </section>
+
+            <aside class="summary-card">
+                <div class="summary-header">
+                    <h2>Order Summary</h2>
+                </div>
+                <div class="summary-body">
+                    <div class="line-item">
+                        <span>Model</span>
+                        <span class="value" id="display-model">Premium Selection</span>
+                    </div>
+                    <div class="line-item">
+                        <span>Service Fee</span>
+                        <span class="value">Included</span>
+                    </div>
+                    <div class="line-item total">
+                        <span>Total Price</span>
+                        <span class="value" id="display-price">Calculated at Checkout</span>
+                    </div>
+                </div>
+                <button type="submit" form="checkout-form" class="main-btn">Confirm Reservation</button>
+                <p class="secure-note">🔒 Encrypted & Secure Transaction</p>
+            </aside>
+        </div>
+    </div>
+    
+</body>
+</html>
