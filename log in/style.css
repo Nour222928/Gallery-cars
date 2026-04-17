@@ -36,8 +36,8 @@ border-radius:10px;
 
 
 box-shadow:
-0 0 20px #ff4d05,
-0 0 15px #ff4d05;
+0 0 20px #800000,
+0 0 15px #800000;
 
 display:flex;
 flex-direction:column;
@@ -62,7 +62,7 @@ transform:translateX(0);
 input{
 padding:10px;
 background:transparent;
-border:1px solid #ff4d05;
+border:1px solid #800000;
 color:white;
 outline:none;
 }
@@ -70,7 +70,7 @@ outline:none;
 button{
 padding:10px;
 border:none;
-background:#ff4d05;
+background:#800000;
 color:black;
 cursor:pointer;
 font-weight:bold;
@@ -81,10 +81,44 @@ a{
     text-decoration: none;
 }
 .switch{
-color:#ff4d05;
+color:#800000;
 cursor:pointer;
 }
 
 h2,p{
     color: aliceblue;
+}
+
+/* --------------------------------- */
+@media screen and (max-width: 1024px) {
+    .container {
+        margin-right: 0; 
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        width: 90%; 
+        height: auto;
+        min-height: 450px;
+    }
+
+    .form {
+        width: 100%;
+        padding: 25px; 
+    }
+
+    .login, .register {
+        
+        transition: 0.4s ease-in-out;
+    }
+
+    
+    .container.active .login {
+        transform: translateX(-120%);
+    }
+
+    .register {
+        transform: translateX(120%);
+    }
 }

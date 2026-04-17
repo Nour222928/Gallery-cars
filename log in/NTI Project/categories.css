@@ -32,13 +32,7 @@ width: 60px;
 height: 40px;
 }
 
-.menu span{
-display:block;
-width:25px;
-height:3px;
-background:white;
-margin:5px 0;
-}
+
 
 .right-header a{
 color:white;
@@ -206,4 +200,71 @@ p{
 
 display: flex;
 
+}
+
+/* ---------------------------------------------- */
+@media screen and (max-width: 1024px) {
+    .cars {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px;
+    }
+    
+    .sidebar {
+        width: 250px;
+    }
+}
+
+/* للشاشات الصغيرة (Mobile) */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column; 
+        gap: 15px;
+        text-align: center;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%; 
+        border-right: none;
+        border-bottom: 1px solid #333;
+    }
+
+    .cars {
+        grid-template-columns: 1fr; 
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+   
+    p, button {
+        position: static; 
+        margin: 10px auto;
+        width: fit-content;
+    }
+
+    .overlay {
+        position: relative;
+        background: rgba(0,0,0,0.8);
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .filter-header {
+        font-size: 24px;
+    }
+    
+    .h4 {
+        font-size: 20px;
+    }
+
+    .right-header a {
+        margin: 0 10px;
+        font-size: 12px;
+    }
 }
