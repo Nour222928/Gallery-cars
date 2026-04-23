@@ -3,20 +3,26 @@
   src: url("font/911\ Porscha.ttf");
 }
 
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+html {
+  scroll-behavior: smooth;
 }
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body{
-  background-color: #000;
+  background: #000;
+  overflow-x: hidden;
 }
 
 header{
 display: flex;
-justify-content: space-between;
-padding: 40px 80px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  flex-wrap: wrap;
 
 }
 
@@ -56,12 +62,6 @@ nav a {
     margin-left: 20px;
 }
 
-.SG{
-
-  margin-right: 400px;
-
-}
-
 .menu a:hover{
 color:#441004;
 }
@@ -82,16 +82,13 @@ section {
   align-items: center;
 }
 
-
-
 #home {
-    
-    position: relative; 
-    min-height: 100vh; 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden; 
+  position: relative;
+  min-height: 120vh;
+  display: flex;
+  align-items: stretch;
+ justify-content: flex-start;
+  padding-left: 80px;
 }
 
 #home::before {
@@ -99,59 +96,50 @@ section {
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
     background: radial-gradient(circle, rgba(0,0,0,0) 40%, rgba(0,0,0,0.8) 100%), url("Copilot.png");  
-    background-size: contain;
+    background-size: cover;
     z-index: -1;
 }
 
 
-#home h1, #home p {
-    color: white;
-    margin: 40px;
-    text-shadow: 2px 2px 10px rgba(0,0,0,0.5); 
-}
-
-
 h2 {
-    font-size: 60px;
-  margin-right: 700px;
-  color:#474646;
-  padding: 10px;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  text-align: left;
+  font-size: 50px;
+  color: #bbbaba;
+}
+p{
+text-align: left;
+  font-size: 40px;
+  color: #fffdfd;
 }
 
+.head {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 600px;
+}
 span{
   font-family: myfont;
   color: #441004;
 }
-
-
-p{
-margin-bottom:60px;
-margin: 10px;
-margin-right:400px;
-font-size: 40px;
-font-family: Arial, Helvetica, sans-serif;
- color:#ffffff;
- 
-}
-
-.head{
-margin: 20px;
-margin-bottom: 400px;
-}
-
 .button a{
   text-decoration: none;
   color: #fff;
 }
 .button{
-padding: 10px;
+
+padding: 20px;
 background-color: #441004;
 border-radius: 15px;
 color: #f5f5f5;
 border: none;
 margin: 15px;
-margin-left: 400px;
+margin: 15px 0;
 font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 font-weight: bold;
 }
@@ -516,94 +504,129 @@ h1{
 /* ----------------Contact----------------------------------------- */
 
 
-@media screen and (max-width: 992px) {
-    header {
-       display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 5%; 
+/* ----------------------------------------------- */
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+  header {
+    padding: 20px 30px;
+  }
+
+  .SG {
+    margin-right: 0;
+  }
+
+  ol {
+    gap: 15px;
     flex-wrap: wrap;
-    }
+  }
 
-    .SG {
-        margin-right: 0; 
-    }
+  #home {
+    padding-left: 40px;
+  }
 
-    .head h2 {
-        font-size: 40px;
-        margin-right: 0;
-        text-align: center;
-    }
+  h2 {
+    font-size: 40px;
+  }
 
-    .head p {
-        font-size: 20px;
-        margin-right: 0;
-        text-align: center;
-    }
+  p {
+    font-size: 28px;
+  }
 
-    .button {
-        margin-left: 0;
-        display: block;
-        width: fit-content;
-        margin: 20px auto;
-    }
+  .main-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-box, .image-box {
+    flex: 1 1 100%;
+  }
+
+  .stats-grid {
+    flex-direction: column;
+  }
+
+  .categories {
+    width: 90%;
+  }
+
+  .button5 {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
 
+/* Mobile */
+@media (max-width: 768px) {
 
-@media screen and (max-width: 600px) {
-   
-    .head h2 {
-        font-size: 30px;
-    }
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
 
-    
-    ol.menu {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
+  ol {
+    flex-direction: column;
+    align-items: center;
+  }
 
-    nav a {
-        padding: 10px;
-    }
+  #home {
+    padding-left: 20px;
+    min-height: 100vh;
+  }
 
-    
-    .stat-number {
-        font-size: 2.5rem;
-    }
+  .head {
+    max-width: 100%;
+  }
 
-   
-    .categories {
-        width: 95%;
-        height: auto;
-    }
+  h2 {
+    font-size: 32px;
+  }
 
-    #categories h5 {
-        font-size: 30px;
-    }
+  p {
+    font-size: 20px;
+  }
 
-    
-    .button5 {
-        position: static; /
-        margin: 20px auto;
-        display: block;
-        width: 80%;
-    }
+  .button {
+    padding: 15px;
+  }
 
-    
-    h1 {
-        font-size: 45px;
-    }
+  h5 {
+    font-size: 30px;
+  }
 
-    .contact {
-        flex-wrap: wrap; 
-        justify-content: center;
-    }
+  h1 {
+    font-size: 50px;
+    margin-bottom: 80px;
+  }
 
-    .contact li a {
-        width: 60px;
-        height: 60px;
-        line-height: 60px;
-        font-size: 30px;
-    }
+  .contact {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+
+  h2 {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  .sign {
+    margin-left: 0;
+  }
+
+  .contact li a {
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    line-height: 60px;
+  }
 }

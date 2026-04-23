@@ -12,7 +12,11 @@
 }
 
 body {
-    background-color: var(--bg);
+    background-image:url('Lamborghini.jfif');
+    background-size: cover;
+   object-fit: fill;
+   width: 100%;
+   height: 100vh;
     color: #fff;
     font-family: 'Inter', sans-serif;
     display: flex;
@@ -112,3 +116,62 @@ h1 {
     font-size: 0.8rem;
     color: var(--text-dim);
 }
+
+/* ---------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+  .success-card {
+    padding: 40px 25px;
+    border-radius: 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .icon-box {
+    width: 70px;
+    height: 70px;
+  }
+
+  .checkmark {
+    width: 35px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 15px;
+  }
+
+  .success-card {
+    padding: 30px 20px;
+    border-radius: 18px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  .main-msg {
+    font-size: 0.9rem;
+  }
+
+  .details-box {
+    padding: 15px;
+    font-size: 0.85rem;
+  }
+
+  .home-btn {
+    padding: 15px;
+    font-size: 0.9rem;
+  }
+
+  .footer-note {
+    font-size: 0.7rem;
+  }
+}
+

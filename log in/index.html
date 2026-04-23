@@ -22,8 +22,16 @@
   <div class="form login">
     <h2>Login</h2>
 
-    <input type="text" placeholder="Username" pattern="[A-Za-z]+" title="Please enter letters only (A-Z or a-z)" required>
-    <input type="password" placeholder="Password" minlength="6" maxlength="10" required>
+<div class="input-box">
+  <i class="icon"><img src="user-interface.png" alt="user"></i>
+  <input type="text" placeholder="Username" pattern="[A-Za-z]+" required>
+</div>
+
+
+    <div class="input-box">
+  <i class="icon"><img src="k.png" alt="lock" width="300"></i>
+  <input type="password" placeholder="Password" minlength="6" maxlength="10" required>
+</div>
 
     <button>Login</button>
 
@@ -37,10 +45,21 @@
   <div class="form register">
     <h2>Create Account</h2>
 
-    <input type="text" placeholder="Username" pattern="[A-Za-z]+" title="Please enter letters only (A-Z or a-z)" required>
-    <input type="email" placeholder="Email" required>
-    <input type="password" placeholder="Password"  minlength="6" maxlength="10" required>
+    <div class="input-box">
+  <i class="icon"><img src="user-interface.png" alt="user"></i>
+  <input type="text" placeholder="Username" pattern="[A-Za-z]+" required>
+</div>
 
+
+    <div class="input-box">
+  <i class="icon"><img src="k.png" alt="lock" width="300"></i>
+  <input type="password" placeholder="Password" minlength="6" maxlength="30" required>
+</div>
+
+    <div class="input-box">
+  <i class="icon"><img src="Gmail Logo PNG.jfif" alt="lock" width="300"></i>
+  <input type="email" placeholder="email" minlength="6" maxlength="30" required>
+</div>
     <button>Register</button>
 
     <p>Already have an account?</p>
